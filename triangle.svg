@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <g transform="translate(256,256)">
+    <polygon points="0,-160 138.56,80 -138.56,80" fill="#ffffff" fill-opacity="0.92" stroke="#00000022" stroke-width="4"/>
+  </g>
+  <text x="50%" y="480" text-anchor="middle" font-family="Inter,system-ui,Arial" font-size="22" fill="#ffffff" opacity="0.85">Generated SVG</text>
+</svg>
